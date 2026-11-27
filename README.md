@@ -169,7 +169,7 @@ The resulting architecture incorporates private networking, managed database ser
 
 The implementation provides an infrastructure foundation for a future production migration, with application deployment and end-to-end integration remaining as subsequent steps.
 
-##Screenshots##
+## Screenshots ##
 
 <img width="1753" height="916" alt="Screenshot 2026-11-26 205758" src="https://github.com/user-attachments/assets/58f05394-1d82-49e2-b179-41fe93bdd4f2" />
 <img width="2557" height="1345" alt="Screenshot 2026-11-26 205025" src="https://github.com/user-attachments/assets/57a691fb-c8f7-47c1-bc09-6e2b93184393" />
